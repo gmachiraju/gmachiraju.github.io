@@ -59,9 +59,14 @@ ul li { margin-bottom: 10px; }
 
 <!-- ========== BIO ========== -->
 <div class="docs-section" id="bio">
-  <h4>Bio</h4>
+  <div class="section-heading-row">
+    <h4>Bio</h4>
+    <div class="section-vignette" role="img" aria-label="Animated schematic of long-context attribution and test-time steering">
+      <canvas data-illust="section-bio" width="312" height="104" aria-hidden="true"></canvas>
+    </div>
+  </div>
   <p>
-  I am a <b>Member of the Technical Staff</b> at <b>Radical Numerics</b>, an SF- & Tokyo-based startup building frontier biological sequence models. My research efforts focus on (a) building modeling primitives for long-context attribution and interpretability, (b) test-time model steering, and (c) methods applications for AI-driven knowledge acquisition — ultimately aiding in our understanding of biological systems and the natural world.
+  I am a <b>Member of the Technical Staff</b> at <b>Radical Numerics</b>, an SF- & Tokyo-based startup building frontier biological sequence models. My research efforts focus on (a) building modeling primitives for long-context attribution and interpretability, (b) test-time model steering, and (c) methods applications for AI-driven knowledge acquisition — ultimately aiding in our understanding of biological systems and the natural world. Lately, I apply designed methods to the space of biosecurity and public health to detect pathogenic sequences and prevent pandemics of natural or artificial origin. In this effort, I lead work on pre-training, post-training, and interpretability on related pathogen sequences across the microbial trees of life.
   </p>
   <p>
   I completed my PhD in Biomedical Informatics at Stanford's Department of Biomedical Data Science and Stanford AI Lab (SAIL), where I was extremely fortunate to be co-advised and mentored by <a href="http://mallicklab.stanford.edu/" target="_blank">Parag Mallick</a> (Radiology) and <a href="https://cs.stanford.edu/~chrismre/" target="_blank">Christopher Ré</a> (CS). My undergraduate training was in Applied Mathematics and Bioengineering at University of California, Berkeley. My CV can be found <a href="https://docs.google.com/document/d/18GSGlWmmsnwIC8LWERlCsfV4lwQD6Ddhe3mG-3Y9FRE/edit?usp=sharing" target="_blank">here</a>.
@@ -74,15 +79,39 @@ ul li { margin-bottom: 10px; }
 
 <!-- ========== Research ========== -->
 <div class="docs-section" id="research">
-  <h4>Research Artifacts</h4>
+  <div class="section-heading-row">
+    <h4>Research Artifacts</h4>
+    <div class="section-vignette" role="img" aria-label="Animated lens sweeping across monomer, cell, pixel, and text tokens">
+      <canvas data-illust="section-research" width="312" height="104" aria-hidden="true"></canvas>
+    </div>
+  </div>
 
   <p>Before working on biological sequence models, I've had the pleasure of building models for multiple token types and modalities in the biomedical domain:</p>
-  <ul class="spaced-list">
-    <li><b>pixels</b> in <font color="#cf44db">images</font> — pathology slides, edge devices, video frames, satellite imagery</li>
-    <li><b>cells</b> in <font color="#425fff">tumors</font> — spatial proteomics</li>
-    <li><b>text spans</b> in <font color="#03a39e">natural language</font> — scientific literature, EHRs</li>
-    <li><b>monomers</b> in <font color="#8337ed">biological sequences</font> — DNA, proteins</li>
-  </ul> 
+  <div class="modality-grid">
+    <div class="modality-card">
+      <canvas data-illust="card-monomers" width="320" height="176" aria-hidden="true"></canvas>
+      <div class="modality-title"><b>monomers</b> in <span class="modality-accent-monomers">biological sequences</span></div>
+      <div class="modality-desc">DNA, proteins</div>
+    </div>
+
+    <div class="modality-card">
+      <canvas data-illust="card-cells" width="320" height="176" aria-hidden="true"></canvas>
+      <div class="modality-title"><b>cells</b> in <span class="modality-accent-cells">tumors</span></div>
+      <div class="modality-desc">spatial proteomics</div>
+    </div>
+
+    <div class="modality-card">
+      <canvas data-illust="card-pixels" width="320" height="176" aria-hidden="true"></canvas>
+      <div class="modality-title"><b>pixels</b> in <span class="modality-accent-pixels">images</span></div>
+      <div class="modality-desc">pathology slides, edge devices, video frames, satellite imagery</div>
+    </div>
+
+    <div class="modality-card">
+      <canvas data-illust="card-text" width="320" height="176" aria-hidden="true"></canvas>
+      <div class="modality-title"><b>text spans</b> in <span class="modality-accent-text">natural language</span></div>
+      <div class="modality-desc">scientific literature, EHRs</div>
+    </div>
+  </div> 
 
   My most recent publications are documented on <a href="{{ site.data.main_info.google_scholar }}" target="_blank">Google Scholar</a>, with a representative sample here:
   <p></p>
@@ -127,7 +156,12 @@ ul li { margin-bottom: 10px; }
 
  <!-- ========== ETCETERA ==========  -->
 <div class="docs-section" id="etcetera">
-  <h4>Etcetera</h4>
+  <div class="section-heading-row">
+    <h4>Etcetera</h4>
+    <div class="section-vignette section-vignette--wide" role="img" aria-label="Animated sequence of drawing on a tablet, visual design curves, a half-timbered home with a camera aperture viewfinder, and sound waveforms">
+      <canvas data-illust="section-etcetera" width="562" height="104" aria-hidden="true"></canvas>
+    </div>
+  </div>
   <p> 
     In my creative down-time, I enjoy exploring graphic/visual design, architectural photography, and sound design. 
     </p>

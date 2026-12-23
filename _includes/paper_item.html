@@ -11,6 +11,8 @@
 
     {% if include.paper.paper_pdf %}
       <a class="button" href="{{ include.paper.paper_pdf | prepend: site.baseurl }}" target="_blank">Paper</a>
+    {% elsif include.paper.venue contains "In review" or include.paper.venue contains "in review" %}
+      <span class="button button-disabled" aria-disabled="true" title="In review">Paper</span>
     {% endif %}
 
     {% if include.paper.slides %}
@@ -27,6 +29,17 @@
 
     {% if include.paper.code %}
       <a class="button" href="{{ include.paper.code }}" target="_blank">Code</a>
+    {% endif %}
+
+    {% if include.paper.tokens %}
+      <span class="token-badges" aria-label="Token modalities">
+        {% for tok in include.paper.tokens %}
+          <span class="token-badge token-badge--{{ tok }}">
+            <canvas data-illust="mini-{{ tok }}" width="48" height="36" aria-hidden="true"></canvas>
+            {% if tok == "text" %}text spans{% else %}{{ tok }}{% endif %}
+          </span>
+        {% endfor %}
+      </span>
     {% endif %}
   </div>
 </div>
