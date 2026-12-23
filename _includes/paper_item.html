@@ -1,0 +1,32 @@
+<div class="paper">
+  <p class="title"><b>{{ include.paper.title }}</b></p>
+  {% if include.paper.authors and include.paper.authors != "" %}
+    <p>{{ include.paper.authors }}</p>
+  {% endif %}
+  <p><i>{{ include.paper.venue }}</i></p>
+  <div class="paper-buttons">
+    {% if include.paper.blog_url %}
+      <a class="button" href="{{ include.paper.blog_url }}" target="_blank">Blog</a>
+    {% endif %}
+
+    {% if include.paper.paper_pdf %}
+      <a class="button" href="{{ include.paper.paper_pdf | prepend: site.baseurl }}" target="_blank">Paper</a>
+    {% endif %}
+
+    {% if include.paper.slides %}
+      <a class="button" href="{{ include.paper.slides | prepend: site.baseurl }}" target="_blank">Slides</a>
+    {% endif %}
+
+    {% if include.paper.poster %}
+      <a class="button" href="{{ include.paper.poster | prepend: site.baseurl }}" target="_blank">Poster</a>
+    {% endif %}
+
+    {% if include.paper.video %}
+      <a class="button" href="{{ include.paper.video }}" target="_blank">Video</a>
+    {% endif %}
+
+    {% if include.paper.code %}
+      <a class="button" href="{{ include.paper.code }}" target="_blank">Code</a>
+    {% endif %}
+  </div>
+</div>

@@ -61,10 +61,10 @@ ul li { margin-bottom: 10px; }
 <div class="docs-section" id="bio">
   <h4>Bio</h4>
   <p>
-  I am a <b>Member of the Technical Staff</b> at <b>Radical Numerics</b>, an SF- & Tokyo-based startup building frontier biological sequence models. My research efforts focus on (a) building modeling primitives for long-context attribution and interpretability, (b) test-time model steering, and (c) methods applications for AI-driven knowledge acquisition — ultimately aiding in our understand of biological systems and the natural world.
+  I am a <b>Member of the Technical Staff</b> at <b>Radical Numerics</b>, an SF- & Tokyo-based startup building frontier biological sequence models. My research efforts focus on (a) building modeling primitives for long-context attribution and interpretability, (b) test-time model steering, and (c) methods applications for AI-driven knowledge acquisition — ultimately aiding in our understanding of biological systems and the natural world.
   </p>
   <p>
-  I completed my PhD in Biomedical Informatics at the Stanford's department of Biomedical Data Science and Stanford AI Lab (SAIL), where I was extremely fortunate to be co-advised and mentored by <a href="http://mallicklab.stanford.edu/" target="_blank">Parag Mallick</a> (Radiology) and <a href="https://cs.stanford.edu/~chrismre/" target="_blank">Christopher Ré</a> (CS). My undergraduate training was in Applied Mathematics and Bioengineering at University of California, Berkeley. My CV can be found <a href="https://docs.google.com/document/d/18GSGlWmmsnwIC8LWERlCsfV4lwQD6Ddhe3mG-3Y9FRE/edit?usp=sharing" target="_blank">here</a>.
+  I completed my PhD in Biomedical Informatics at Stanford's Department of Biomedical Data Science and Stanford AI Lab (SAIL), where I was extremely fortunate to be co-advised and mentored by <a href="http://mallicklab.stanford.edu/" target="_blank">Parag Mallick</a> (Radiology) and <a href="https://cs.stanford.edu/~chrismre/" target="_blank">Christopher Ré</a> (CS). My undergraduate training was in Applied Mathematics and Bioengineering at University of California, Berkeley. My CV can be found <a href="https://docs.google.com/document/d/18GSGlWmmsnwIC8LWERlCsfV4lwQD6Ddhe3mG-3Y9FRE/edit?usp=sharing" target="_blank">here</a>.
   </p>
   <p> 
   <b>My name</b> is most similarly pronounced as Batman's city of residence, "Gotham" (i.e. <i>GAW-thum</i>). There are many intonation variants for my Sanskrit-originating name across India, but this pronunciation is the closest to the North Indian variant. I also go by "Machi" if that's easier. 
@@ -89,37 +89,28 @@ ul li { margin-bottom: 10px; }
   
   <ul class="tab-nav">
     <li><div class="button active" data-ref="#papers-selected">Selected</div></li>
+    <li><div class="button" data-ref="#papers-blogs">Blogs</div></li>
+    <li><div class="button" data-ref="#papers-preprints">Papers/Preprints</div></li>
   </ul>
   <div class="tab-content">
     <div class="tab-pane active" id="papers-selected">
       {% assign selected_papers = site.data.publications.papers | where: "selected", "y" %}
       {% for paper in selected_papers %}
-        <div class="paper">
-          <p class="title"><b>{{ paper.title }}</b></p>
-          <p>{{ paper.authors }}</p>
-          <p><i>{{ paper.venue }}</i></p>
-           <div class="paper-buttons">
-            {% if paper.paper_pdf %}
-              <a class="button" href="{{ paper.paper_pdf | prepend: site.baseurl }}" target="_blank">Paper</a>
-            {% endif %}
+        {% include paper_item.html paper=paper %}
+      {% endfor %}
+    </div>
 
-            {% if paper.slides %}
-              <a class="button" href="{{ paper.slides | prepend: site.baseurl }}" target="_blank">Slides</a>
-            {% endif %}
+    <div class="tab-pane" id="papers-blogs">
+      {% assign selected_blogs = site.data.publications.papers | where: "selected", "y" | where: "type", "blog" %}
+      {% for paper in selected_blogs %}
+        {% include paper_item.html paper=paper %}
+      {% endfor %}
+    </div>
 
-            {% if paper.poster %}
-              <a class="button" href="{{ paper.poster | prepend: site.baseurl }}" target="_blank">Poster</a>
-            {% endif %}
-
-            {% if paper.video %}
-              <a class="button" href="{{ paper.video }}" target="_blank">Video</a>
-            {% endif %}
-
-            {% if paper.code %}
-              <a class="button" href="{{ paper.code }}" target="_blank">Code</a>
-            {% endif %}
-          </div>
-        </div>
+    <div class="tab-pane" id="papers-preprints">
+      {% assign selected_academic = site.data.publications.papers | where: "selected", "y" | where: "type", "paper" %}
+      {% for paper in selected_academic %}
+        {% include paper_item.html paper=paper %}
       {% endfor %}
     </div>
   </div>
@@ -213,6 +204,6 @@ ul li { margin-bottom: 10px; }
 <div class="docs-section" id="template">
     <h4>Acknowledgement</h4>
     <p>
-    This website uses the website design and template by <a href="https://github.com/msaveski/www_personal">Martin Saveski</a>. Some stylisitc alterations were made with inspiration from <a href="https://github.com/thashim/thashim.github.io">Tatsunori Hashimoto</a>.
+    This website uses the website design and template by <a href="https://github.com/msaveski/www_personal">Martin Saveski</a>. Some stylistic alterations were made with inspiration from <a href="https://github.com/thashim/thashim.github.io">Tatsunori Hashimoto</a>.
   </p>
 </div>

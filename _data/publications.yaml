@@ -1,36 +1,77 @@
 papers:
 
+  - title: "Biodefense with Omnii-1, through API and edge deployment"
+    authors: "Gautam Machiraju, Benjamin Siranosian, Avery Noonan, Maxwell Bates, Alessandro Moro, Federico Berto, Dragos Secrieru, Brian Pepin, Christine Parthemore, and Stefano Massaroli"
+    venue: "Radical Numerics blog (Oct 2026)"
+    blog_url: https://www.radicalnumerics.ai/blog/omnii-defense-api
+    type: blog
+    selected: y
+
+  - title: "Applying Omnii-1 across the genetic architecture of human disease"
+    authors: "Shan V. Andrews, Karin Isaev, Devjeet Roy, Gautam Machiraju, Brian Pepin, and Michael Poli"
+    venue: "Radical Numerics blog (Oct 2026)"
+    blog_url: https://www.radicalnumerics.ai/blog/omnii-genetics
+    type: blog
+    selected: y
+
+  - title: "Finding proteins that separate rare earth metals, with Omnii-1"
+    authors: "Armin Thomas, Gautam Machiraju, Benjamin Siranosian, and Christine Parthemore"
+    venue: "Radical Numerics blog (Oct 2026)"
+    blog_url: https://www.radicalnumerics.ai/blog/omnii-rare-earth
+    type: blog
+    selected: y
+
+  - title: "A new era of biological threats, and the technology to defend against them"
+    authors: ""
+    venue: "Radical Numerics blog (Jun 2026)"
+    blog_url: https://www.radicalnumerics.ai/blog/omnii-defense-preview
+    type: blog
+    selected: y
+
+  - title: "Benchmarking Temporal Fact Grounding in Longitudinal EHRs"
+    authors: "Scott L Fleming*, Gautam Machiraju*, Arjun Beniwal, Shreyas A Bhave, Zachary Huemann, Carson K Lam, Stephen Pope-Rolewski, Arezu Shekari-Gupta, Jennifer A Stiso, Tyler Stuessi, Jason Alan Fries"
+    venue: "Machine Learning for Health (ML4H), 2025 (Findings Track)"
+    paper_pdf: https://openreview.net/forum?id=Srle5374vE
+    type: paper
+    selected: y
+
   - title: "Smarter by Design: How SmarterDx Engineered Clinical AI for the Complexity of Healthcare"
     authors: "" 
     venue: "Company whitepaper (2025)"
     paper_pdf: https://www.smarterdx.com/smarter-by-design?utm_source=Social&utm_medium=LinkedIn&utm_campaign=Smarter+by+Design
-    selected: y 
+    type: paper
+    selected: n 
 
   - title: "Prospector Heads: Generalized Feature Attribution for Large Models & Data"
     authors: "Gautam Machiraju, Alexander Derry, Arjun Desai, Neel Guha, Amir-Hossein Karimi, James Zou, Russ Altman, Christopher Ré, Parag Mallick" 
     venue: "International Conference on Machine Learning (ICML), 2024"
     paper_pdf: https://arxiv.org/abs/2402.11729
+    type: paper
     selected: y 
 
   - title: "Development and Evaluation of an Image-based Deep Learning Algorithm to Classify Skin Lesions from Mpox Virus Infection"
     authors: "Alexander Henry Thieme, Yuanning Zheng, Gautam Machiraju, et al."
     venue: "Nature Medicine (2023)"
+    type: paper
     selected: y
 
   - title: "A Dataset Generation Framework for Evaluating Megapixel Image Classifiers & their Explanations"
     authors: "Gautam Machiraju, Sylvia Plevritis, Parag Mallick"
     venue: "European Conference on Computer Vision (ECCV), 2022"
-    selected: y
+    type: paper
+    selected: n
 
   - title: "Developing Machine Learning Models to Personalize Care Levels among Emergency Room Patients for Hospital Admission"
     authors: "Minh Nguyen, Conor Corbin, Tiffany Eulalio, Nicolai Ostberg, Gautam Machiraju, Ben Marafino, Michael Baiocchi, Christian Rose, Jonathan Chen"
     venue: "Journal of the American Medical Informatics Association (2021)"
+    type: paper
     selected: y
 
   - title: "Multicompartment Modeling of Protein Shedding Kinetics During Vascularized Tumor Growth"
     authors: "Gautam Machiraju, Parag Mallick, Hermann Frieboes"
     venue: "Nature Scientific Reports (2020)"
-    selected: y
+    type: paper
+    selected: n
 
  
 
