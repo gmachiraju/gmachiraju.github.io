@@ -1,6 +1,6 @@
 papers:
 
-  - title: "Spatial proteomic attribution and transcriptomic language model features link salient patterning to lung cancer survival"
+  - title: "Prospector attribution model extracts interpretable outcome-associated tissue patterns from spatial single-cell data"
     authors: "Gautam Machiraju, Fiona Ginty, Christopher Ré, Parag Mallick"
     venue: "In review"
     type: paper
